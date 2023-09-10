@@ -1,5 +1,5 @@
-# Welcome to the clean_business_chart wiki!
-
+# Welcome to the Clean Business Chart wiki!
+![Logo Clean Business Chart](https://repository-images.githubusercontent.com/604827875/591c468b-f5b0-4240-8931-a305fbec0357)
 ### Why Clean Business Chart?
 
 As a data analyst, I'm using Python for more complex analysis. And right there, where I have some findings, I need to do a lot of work to get a good business chart out of matplotlib or seaborn (both are visualisation packages in the Python world).
