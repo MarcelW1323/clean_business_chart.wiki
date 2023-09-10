@@ -13,6 +13,6 @@ At the **top** over the monthly bars you'll see the variance bars. The variance 
 
 At te **top-right** you'll see a few colored indicators. You'll see a green indicator with the value +26, indicating that the total of the stacked bar (Actual+Forecast) is 26 mUSD greater than the Plan and that is good from the perspective of the business. Next you'll see a red indicator with the value of -29, indicating that the total of the stacked bar (Actual+Forecast) is 29 mUSD less than the Previous Year and that is bad from the perspective of the business.
 
-#### Storytelling
+### Storytelling with this chart
 This chart makes it easy for storytelling. With some storytelling-attributes you can help the eye track to what the message will convey, but even without these attributes you can easily tell a story, for example this one:
 If the forecast becomes reality, we will hit 180 mUSD, which is 26 mUSD above plan and 29 mUSB less than previous year.
