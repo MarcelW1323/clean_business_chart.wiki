@@ -15,4 +15,4 @@ Thanks for reading,<br>
 Marcel Wuijtenburg<br>
 marcelw1323(at)gmail.com
 
-You can follow the public LinkedIn-group of Clean Business Chart at __[LinkedIn](https://www.linkedin.com/groups/12827987/)__ to keep you up-to-date.
+You can follow the public __[LinkedIn-group of Clean Business Chart](https://www.linkedin.com/groups/12827987/)__ to keep you up-to-date.
